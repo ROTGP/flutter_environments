@@ -1,17 +1,18 @@
 import 'package:flutter/material.dart';
 import 'main.dart';
 
-class Env {
+abstract class Env {
 
-  static Env value;
+  static late Env value;
 
-  String baseUrl;
-  Color primarySwatch;
+  String get baseUrl;
+  MaterialColor get primarySwatch;
 
   Env() {
     value = this;
     runApp(MyApp(this));
   }
 
-  String get name => runtimeType.toString();
+  // Explicit rather than runtimeType, which is minified in release web builds.
+  String get name;
 }

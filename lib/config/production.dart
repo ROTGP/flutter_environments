@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 void main() => Production();
 
 class Production extends Env {
+  final String name = 'Production';
   final String baseUrl = 'https://api.website.org';
-  final Color primarySwatch = Colors.teal;
+  final MaterialColor primarySwatch = Colors.teal;
 }

@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 void main() => Testing();
 
 class Testing extends Env {
+  final String name = 'Testing';
   final String baseUrl = 'https://api.testing.website.org';
-  final Color primarySwatch = Colors.lime;
+  final MaterialColor primarySwatch = Colors.lime;
 }

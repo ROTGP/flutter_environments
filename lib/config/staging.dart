@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 void main() => Staging();
 
 class Staging extends Env {
+  final String name = 'Staging';
   final String baseUrl = 'https://api.staging.website.org'; 
-  final Color primarySwatch = Colors.amber;
+  final MaterialColor primarySwatch = Colors.amber;
 }
